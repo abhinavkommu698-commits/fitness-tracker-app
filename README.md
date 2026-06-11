@@ -61,6 +61,19 @@ bash flutter run
 
 ## 👨‍💻 Author
 
-Kommu Abhinav CSE (AI&ML)
+KOMMU ABHINAV
 
-Flutter Development 
+## 📸 Screenshots
+
+### Dashboard
+
+Dashboard
+
+### Add Activity
+
+Add Activity
+
+### Statistics
+
+Statistics
+>>>>>>> 028ef62 (Update README with screenshots)
