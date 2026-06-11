@@ -1,17 +1,66 @@
-# fitness_tracker_app
+# 🏋️ Fitness Tracker App
 
-A new Flutter project.
+A Flutter-based Fitness Tracker application that helps users track daily workouts, calories burned, and exercise duration.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+- Add fitness activities manually
+- Track workout duration
+- Track calories burned
+- Dashboard with daily progress
+- Statistics screen with activity history
+- Progress bars for fitness goals
+- Delete activities
+- Local data persistence using Hive Database
+- State management using Provider
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Hive Database
+- Provider State Management
+- Material 3 UI
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
+text lib/ ├── models/ ├── providers/ ├── services/ ├── screens/ ├── widgets/ └── main.dart 
+
+## 📸 Screenshots
+
+### Dashboard
+(Add dashboard screenshot here)
+
+### Add Activity
+(Add activity screenshot here)
+
+### Statistics
+(Add statistics screenshot here)
+
+## 🚀 Getting Started
+
+1. Clone the repository
+
+bash git clone https://github.com/abhinavkommu698-commits/fitness-tracker-app.git 
+
+2. Install dependencies
+
+bash flutter pub get 
+
+3. Run the application
+
+bash flutter run 
+
+## 📊 Functionality
+
+- Users can record workouts.
+- Activities are stored locally using Hive.
+- Dashboard displays daily fitness progress.
+- Statistics screen shows activity history.
+- Data persists even after restarting the application.
+
+## 👨‍💻 Author
+
+Kommu Abhinav CSE (AI&ML)
+
+Flutter Development 
